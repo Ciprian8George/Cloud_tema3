@@ -1,0 +1,7 @@
+flask==2.2.5
+azure-cosmos==4.3.0
+gunicorn==20.1.0
+python-dotenv==1.0.0
+opencensus-ext-azure
+opencensus-ext-flask
+opencensus-ext-logging
